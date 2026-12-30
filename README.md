@@ -4,11 +4,11 @@ dev, design, video, photo, writing. i do a lot of things, and believe me, i'm no
 
 **projects**
 
-- [psodin](https://github.com/YkaruusMP4/psodin): a PS1 emulator in Odin, very early days
-- [sh8](https://github.com/YkaruusMP4/sh8): a tiny shader console with its own shell and editor, in Odin
-- [90sgs](https://github.com/YkaruusMP4/90sgs): a Python engine with a synth and CRT shaders
-- [TCTC](https://github.com/YkaruusMP4/TCTC): encryption and compression, built to learn, with [oEdicode](https://github.com/oEdicode)
-- [kernostat](https://github.com/YkaruusMP4/kernostat): RAM and CPU stats read straight from `/proc`
+- [psodin](https://github.com/YkaruusMP4/psodin): a PS1 emulator in Odin, rendering with wgpu, very early days
+- [sh8](https://github.com/YkaruusMP4/sh8): a fantasy console in Odin on wgpu, with its own DSL on top of WGSL
+- [kernostat](https://github.com/YkaruusMP4/kernostat): RAM and CPU stats read straight from `/proc` (back to it after psodin)
+- [TCTC](https://github.com/YkaruusMP4/TCTC): encryption and compression, built to learn, with [oEdicode](https://github.com/oEdicode) (paused)
+- [90sgs](https://github.com/YkaruusMP4/90sgs): a Wolf3D-style raycaster, in Python (yes, lol) on pygame-ce with moderngl shaders, pretty well optimized (archived)
 
 **stack** Rust, Odin, Go, Python, Lua, Svelte, Astro, JavaScript, TypeScript, Kotlin
 
